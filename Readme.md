@@ -8,7 +8,7 @@
 * US + FR citizen. Tier-3 investigation cleared.
 
 ### Certifications:
-CISSP, CISM, CEH, CNDA, CMMC-RP, CMMC-CCP (CCA in process), AWS-SCS Security specialty, AWS-SAA Solutions Architect, Azure AI Fundamentals, Azure Fundamentals.<br/>
+CISSP, CISM, CEH, CNDA, CMMC-RP, CMMC-CCP (CCA in process), AWS-SCS Security specialty, AWS-SAA Solutions Architect, Azure AI Fundamentals, Azure Fundamentals, AGWA - Associate Google Workspace Administrator.<br/>
 Applied Data Science with Python Specialization - University of Michigan
 
 <img alt="CMMC-CCP" src="https://raw.githubusercontent.com/guermonprez/guermonprez.github.io/master/badge_CMMC-CCP.png" height=60>
@@ -22,6 +22,7 @@ Applied Data Science with Python Specialization - University of Michigan
 <img alt="CEH" src="https://raw.githubusercontent.com/guermonprez/guermonprez.github.io/master/badge_CEH.png" height=60>
 <img alt="CNDA" src="https://raw.githubusercontent.com/guermonprez/guermonprez.github.io/master/badge_CNDA.png" height=60>
 <img alt="CNDA" src="https://raw.githubusercontent.com/guermonprez/guermonprez.github.io/master/badge_UM.png" height=60>
+<img alt="AGWA" src="https://raw.githubusercontent.com/guermonprez/guermonprez.github.io/master/badge_AGWA.png" height=60>
 
 
 ### Some of my public demos:
